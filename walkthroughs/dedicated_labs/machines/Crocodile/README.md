@@ -1,5 +1,5 @@
 # Crocodile (Hack The Box): Walkthrough
-![Crocodile](images/Crocodile.png)
+<img src="images/Crocodile.png" alt="Crocodile" width="300">
 > Machine: Crocodile (retired)
 > Target: 10.129.64.57
 > Skills: service enumeration, anonymous FTP, directory enumeration, web form brute force, result verification
